@@ -1,4 +1,4 @@
-# 🛒 Customer Churn Prediction & Retention Dashboard
+# 🛒 Grocery Customer Retention and Churn Dashboard
 
 ### AI-powered insights for grocery commerce platforms
 
@@ -61,7 +61,9 @@ The system uses machine learning to identify users likely to leave, and provides
 ## 📦 How to Run (UI only)
 
 ```bash
-streamlit run dashboard.py
+streamlit run app.py
+
+
 ```
 
 ---
